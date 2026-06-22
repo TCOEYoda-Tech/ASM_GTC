@@ -1,0 +1,12 @@
+node_modules
+playwright-report
+test-results
+blob-report
+.env*
+*.log
+*.zip
+storageState*.json
+auth*.json
+screenshots
+videos
+traces/
